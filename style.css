@@ -1,0 +1,11 @@
+
+.head1{
+    color: rgb(228, 25, 127, 0.5);
+    background-color: rgb(228, 125, 185, 0.3);
+    font-family: monospace, sans-serif;
+}
+.para1{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: medium;
+    background-color: rgb(193, 139, 214);
+}
